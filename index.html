@@ -1,0 +1,261 @@
+
+"""
+
+# Project definitions
+projects = [
+    ("1-portafolio", "Portafolio Personal", """
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio Personal</title>
+<style>{css}</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="avatar">JA</div>
+      <div>
+        <h1>Juancho Arenas</h1>
+        <p class="small">Desarrollador en formación | Apasionado por el frontend y la automatización con Python.</p>
+      </div>
+    </div>
+
+    <h2>Sobre mí</h2>
+    <p>Soy estudiante de Ingeniería de Sistemas con interés en construir interfaces limpias, accesibles y eficientes.
+       Me gusta trabajar con HTML, CSS y JavaScript moderno, y complementar con Python para automatizar procesos.</p>
+
+    <h2>Habilidades</h2>
+    <div>
+      <span class="badge">HTML5</span>
+      <span class="badge">CSS3</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Git & GitHub</span>
+      <span class="badge">Python</span>
+      <span class="badge">Responsive Design</span>
+    </div>
+
+    <h2>Libros leídos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="{img_libro1}" alt="Clean Code - portada">
+        <h3>Clean Code</h3>
+        <p class="small"><strong>Autor:</strong> Robert C. Martin</p>
+      </div>
+      <div class="card">
+        <img src="{img_libro2}" alt="El Programador Pragmático - portada">
+        <h3>El Programador Pragmático</h3>
+        <p class="small"><strong>Autor:</strong> Andrew Hunt & David Thomas</p>
+      </div>
+      <div class="card">
+        <img src="{img_libro3}" alt="Eloquent JavaScript - portada">
+        <h3>Eloquent JavaScript</h3>
+        <p class="small"><strong>Autor:</strong> Marijn Haverbeke</p>
+      </div>
+    </div>
+
+    <div class="footer">© 2025 Juancho Arenas — Portafolio personal.</div>
+  </div>
+</body>
+</html>
+"""),
+
+    ("2-turisticos", "Lugares Turísticos Favoritos", """
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lugares Turísticos Favoritos</title>
+<style>{css}</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Mis 5 destinos favoritos</h1>
+    <p>Una selección personal de lugares con historia, cultura y naturaleza para visitar al menos una vez.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="{img1}" alt="Cartagena de Indias">
+        <h3>Cartagena de Indias</h3>
+        <p class="small"><strong>Descripción:</strong> Ciudad amurallada con arquitectura colonial y fuerte herencia histórica.</p>
+        <p class="small"><strong>Ubicación:</strong> Costa del Caribe colombiano.</p>
+      </div>
+      <div class="card">
+        <img src="{img2}" alt="Machu Picchu">
+        <h3>Machu Picchu</h3>
+        <p class="small"><strong>Descripción:</strong> Antigua ciudad inca, una maravilla arqueológica entre montañas.</p>
+        <p class="small"><strong>Ubicación:</strong> Región de Cusco, Perú.</p>
+      </div>
+      <div class="card">
+        <img src="{img3}" alt="Parque Tayrona">
+        <h3>Parque Tayrona</h3>
+        <p class="small"><strong>Descripción:</strong> Reservas naturales con playas, selva y biodiversidad única.</p>
+        <p class="small"><strong>Ubicación:</strong> Santa Marta, Colombia.</p>
+      </div>
+      <div class="card">
+        <img src="{img4}" alt="Chichen Itzá">
+        <h3>Chichén Itzá</h3>
+        <p class="small"><strong>Descripción:</strong> Zona arqueológica maya con la icónica pirámide de Kukulkán.</p>
+        <p class="small"><strong>Ubicación:</strong> Yucatán, México.</p>
+      </div>
+      <div class="card">
+        <img src="{img5}" alt="Isla de San Andrés">
+        <h3>Isla de San Andrés</h3>
+        <p class="small"><strong>Descripción:</strong> Mar de siete colores, arrecifes y vida caribe vibrante.</p>
+        <p class="small"><strong>Ubicación:</strong> Archipiélago de San Andrés, Colombia.</p>
+      </div>
+    </div>
+    <div class="footer">Guía personal de viajes — 2025.</div>
+  </div>
+</body>
+</html>
+"""),
+
+    ("3-videojuegos", "Videojuegos Favoritos", """
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videojuegos Favoritos</title>
+<style>{css}</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Mis 5 videojuegos favoritos</h1>
+    <p>Historias, mundos abiertos y experiencias cooperativas que me encantan.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="{img1}" alt="The Witcher 3">
+        <h3>The Witcher 3</h3>
+        <p class="small"><strong>Resumen:</strong> RPG de mundo abierto con narrativa profunda y decisiones significativas.</p>
+      </div>
+      <div class="card">
+        <img src="{img2}" alt="Hollow Knight">
+        <h3>Hollow Knight</h3>
+        <p class="small"><strong>Resumen:</strong> Metroidvania desafiante con arte dibujado a mano y banda sonora envolvente.</p>
+      </div>
+      <div class="card">
+        <img src="{img3}" alt="Minecraft">
+        <h3>Minecraft</h3>
+        <p class="small"><strong>Resumen:</strong> Sandbox creativo para construir, explorar y sobrevivir solo o con amigos.</p>
+      </div>
+      <div class="card">
+        <img src="{img4}" alt="God of War (2018)">
+        <h3>God of War (2018)</h3>
+        <p class="small"><strong>Resumen:</strong> Acción y narrativa emotiva en un viaje mitológico nórdico.</p>
+      </div>
+      <div class="card">
+        <img src="{img5}" alt="FIFA">
+        <h3>FIFA</h3>
+        <p class="small"><strong>Resumen:</strong> Simulación de fútbol con modos competitivos y cooperativos.</p>
+      </div>
+    </div>
+    <div class="footer">Selección personal — 2025.</div>
+  </div>
+</body>
+</html>
+"""),
+
+    ("4-musicos", "Músicos Favoritos", """
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Músicos Favoritos</title>
+<style>{css}</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Mis 5 músicos/bandas favoritas</h1>
+    <p>Artistas que marcaron mi gusto musical por su estilo y trayectoria.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="{img1}" alt="Daft Punk">
+        <h3>Daft Punk</h3>
+        <p class="small"><strong>Biografía:</strong> Dúo francés pionero de la música electrónica y el house.</p>
+        <p class="small"><strong>Álbum representativo:</strong> Random Access Memories</p>
+      </div>
+      <div class="card">
+        <img src="{img2}" alt="Coldplay">
+        <h3>Coldplay</h3>
+        <p class="small"><strong>Biografía:</strong> Banda británica de pop/rock alternativo de gran influencia global.</p>
+        <p class="small"><strong>Álbum representativo:</strong> A Rush of Blood to the Head</p>
+      </div>
+      <div class="card">
+        <img src="{img3}" alt="Shakira">
+        <h3>Shakira</h3>
+        <p class="small"><strong>Biografía:</strong> Cantautora colombiana con fusión de pop, rock y ritmos latinos.</p>
+        <p class="small"><strong>Álbum representativo:</strong> Pies Descalzos</p>
+      </div>
+      <div class="card">
+        <img src="{img4}" alt="Soda Stereo">
+        <h3>Soda Stereo</h3>
+        <p class="small"><strong>Biografía:</strong> Banda argentina emblemática del rock en español.</p>
+        <p class="small"><strong>Álbum representativo:</strong> Signos</p>
+      </div>
+      <div class="card">
+        <img src="{img5}" alt="Foo Fighters">
+        <h3>Foo Fighters</h3>
+        <p class="small"><strong>Biografía:</strong> Banda de rock estadounidense liderada por Dave Grohl.</p>
+        <p class="small"><strong>Álbum representativo:</strong> Wasting Light</p>
+      </div>
+    </div>
+    <div class="footer">Playlist personal — 2025.</div>
+  </div>
+</body>
+</html>
+"""),
+
+    ("5-restaurantes", "Restaurantes Favoritos", """
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurantes Favoritos</title>
+<style>{css}</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Mis 5 restaurantes favoritos</h1>
+    <p>Opciones imperdibles por su sabor, ambiente y propuesta culinaria.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="{img1}" alt="La Cazuela de la Abuela">
+        <h3>La Cazuela de la Abuela</h3>
+        <p class="small"><strong>Ubicación:</strong> Medellín, Colombia.</p>
+        <p class="small"><strong>Menú:</strong> Comida típica paisa con porciones generosas y sazón casera.</p>
+      </div>
+      <div class="card">
+        <img src="{img2}" alt="Sushi Zen">
+        <h3>Sushi Zen</h3>
+        <p class="small"><strong>Ubicación:</strong> Bogotá, Colombia.</p>
+        <p class="small"><strong>Menú:</strong> Sushi clásico y fusiones con productos frescos.</p>
+      </div>
+      <div class="card">
+        <img src="{img3}" alt="Taco Loco">
+        <h3>Taco Loco</h3>
+        <p class="small"><strong>Ubicación:</strong> Ciudad de México, México.</p>
+        <p class="small"><strong>Menú:</strong> Tacos al pastor, suadero y gringas.</p>
+      </div>
+      <div class="card">
+        <img src="{img4}" alt="Pizzería Nonna">
+        <h3>Pizzería Nonna</h3>
+        <p class="small"><strong>Ubicación:</strong> Buenos Aires, Argentina.</p>
+        <p class="small"><strong>Menú:</strong> Pizza estilo napolitano con masa madre.</p>
+      </div>
+      <div class="card">
+        <img src="{img5}" alt="Bistró Mar & Tierra">
+        <h3>Bistró Mar & Tierra</h3>
+        <p class="small"><strong>Ubicación:</strong> Lima, Perú.</p>
+        <p class="small"><strong>Menú:</strong> Cocina peruana contemporánea con enfoque en mariscos.</p>
+      </div>
+    </div>
+    <div class="footer">Guía gastronómica personal — 2025.</div>
+  </div>
+</body>
+</html>
+"""),
